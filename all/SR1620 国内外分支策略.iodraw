@@ -95,9 +95,9 @@
         <mxCell id="kpmOmPlEreuPHC1vID0P-21" value="2.18.0" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="880" y="370" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="kpmOmPlEreuPHC1vID0P-23" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="kpmOmPlEreuPHC1vID0P-14" target="kpmOmPlEreuPHC1vID0P-21">
+        <mxCell id="kpmOmPlEreuPHC1vID0P-23" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" target="kpmOmPlEreuPHC1vID0P-21">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="430" y="570" as="sourcePoint" />
+            <mxPoint x="410" y="590" as="sourcePoint" />
             <mxPoint x="480" y="520" as="targetPoint" />
             <Array as="points">
               <mxPoint x="400" y="530" />
@@ -110,8 +110,8 @@
             <mxPoint x="140" y="210" as="sourcePoint" />
             <mxPoint x="190" y="160" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="170" y="500" />
-              <mxPoint x="310" y="500" />
+              <mxPoint x="170" y="480" />
+              <mxPoint x="310" y="480" />
             </Array>
           </mxGeometry>
         </mxCell>
