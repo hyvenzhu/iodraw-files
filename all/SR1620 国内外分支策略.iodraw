@@ -105,7 +105,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="kpmOmPlEreuPHC1vID0P-25" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="kpmOmPlEreuPHC1vID0P-25" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;shape=link;" edge="1" parent="1" source="kpmOmPlEreuPHC1vID0P-14" target="kpmOmPlEreuPHC1vID0P-21">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="420" y="580" as="sourcePoint" />
             <mxPoint x="470" y="530" as="targetPoint" />
