@@ -7,6 +7,9 @@
         <mxCell id="kpmOmPlEreuPHC1vID0P-1" value="2.15.0.26868" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="150" y="320" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="kpmOmPlEreuPHC1vID0P-2" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="220" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
