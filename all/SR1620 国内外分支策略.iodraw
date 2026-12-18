@@ -37,7 +37,7 @@
         <mxCell id="kpmOmPlEreuPHC1vID0P-7" value="国内" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="-60" y="385" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="kpmOmPlEreuPHC1vID0P-8" value="哥伦比亚" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="kpmOmPlEreuPHC1vID0P-8" value="哥伦比亚、CE" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="-60" y="225" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="kpmOmPlEreuPHC1vID0P-9" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="kpmOmPlEreuPHC1vID0P-2">
@@ -49,7 +49,7 @@
         <mxCell id="kpmOmPlEreuPHC1vID0P-10" value="2.16.0" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="370" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="kpmOmPlEreuPHC1vID0P-11" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="kpmOmPlEreuPHC1vID0P-11" value="2.16.1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="480" y="370" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
