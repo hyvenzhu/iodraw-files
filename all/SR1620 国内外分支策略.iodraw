@@ -79,13 +79,13 @@
         <mxCell id="kpmOmPlEreuPHC1vID0P-17" value="2.17.0" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="680" y="370" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="kpmOmPlEreuPHC1vID0P-20" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1" source="kpmOmPlEreuPHC1vID0P-17">
+        <mxCell id="kpmOmPlEreuPHC1vID0P-20" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;edgeStyle=orthogonalEdgeStyle;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="740" y="500" as="sourcePoint" />
-            <mxPoint x="340" y="570" as="targetPoint" />
+            <mxPoint x="760" y="430" as="sourcePoint" />
+            <mxPoint x="360" y="570" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="740" y="500" />
-              <mxPoint x="341" y="500" />
+              <mxPoint x="760" y="500" />
+              <mxPoint x="361" y="500" />
             </Array>
           </mxGeometry>
         </mxCell>
